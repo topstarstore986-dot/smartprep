@@ -1,0 +1,567 @@
+[
+ {
+  "test": "[ipad-mini] app opens (welcome screen)",
+  "pass": true,
+  "detail": ""
+ },
+ {
+  "test": "[ipad-mini] no horizontal overflow on welcome",
+  "pass": true,
+  "detail": ""
+ },
+ {
+  "test": "[ipad-mini] onboarding → Student Mode home",
+  "pass": true,
+  "detail": ""
+ },
+ {
+  "test": "[ipad-mini] every home button has a handler",
+  "pass": true,
+  "detail": "[]"
+ },
+ {
+  "test": "[ipad-mini] initial assessment completes (66 items, adaptive)",
+  "pass": true,
+  "detail": "66"
+ },
+ {
+  "test": "[ipad-mini] assessment flag saved",
+  "pass": true,
+  "detail": ""
+ },
+ {
+  "test": "[ipad-mini] daily plan shows blocks",
+  "pass": true,
+  "detail": "5"
+ },
+ {
+  "test": "[ipad-mini] 1st wrong → no \"Wrong\" only; hint + retry offered",
+  "pass": true,
+  "detail": ""
+ },
+ {
+  "test": "[ipad-mini] 2nd wrong → step-by-step explanation + correct answer",
+  "pass": true,
+  "detail": ""
+ },
+ {
+  "test": "[ipad-mini] similar-question button offered",
+  "pass": true,
+  "detail": ""
+ },
+ {
+  "test": "[ipad-mini] similar question uses same skill",
+  "pass": true,
+  "detail": "{'s': True, 'k': 'en.alpha'}"
+ },
+ {
+  "test": "[ipad-mini] failing similar → different explanation (not repeated)",
+  "pass": true,
+  "detail": ""
+ },
+ {
+  "test": "[ipad-mini] Thai voice requested",
+  "pass": true,
+  "detail": "['th-TH|ปลา ขึ้นต้นด้วยพยัญชนะตัวใดคะ', 'th-TH|เยี่ยมเลย', 'th-TH|ตัว บ คือข้อใดคะ']"
+ },
+ {
+  "test": "[ipad-mini] English voice requested",
+  "pass": true,
+  "detail": "['th-TH|ไม่เป็นไรนะคะ ครูจะลองอธิบายอีกแบบหนึ่ง ', 'en-US|What is this?', 'en-US|What is this?']"
+ },
+ {
+  "test": "[ipad-mini] every lesson in all 7 subjects opens",
+  "pass": true,
+  "detail": "[]"
+ },
+ {
+  "test": "[ipad-mini] exercises work in every subject",
+  "pass": true,
+  "detail": ""
+ },
+ {
+  "test": "[ipad-mini] exam countdown runs",
+  "pass": true,
+  "detail": "('10:00', '9:58')"
+ },
+ {
+  "test": "[ipad-mini] exam resumes after reload (no data loss)",
+  "pass": true,
+  "detail": ""
+ },
+ {
+  "test": "[ipad-mini] time up → exam auto-submitted",
+  "pass": true,
+  "detail": ""
+ },
+ {
+  "test": "[ipad-mini] score & per-question time saved",
+  "pass": true,
+  "detail": "{'s': 2, 't': 10, 'auto': True, 'ms': [2017, 449]}"
+ },
+ {
+  "test": "[ipad-mini] exam explanation modal",
+  "pass": true,
+  "detail": ""
+ },
+ {
+  "test": "[ipad-mini] timed practice: question auto-advances at 0s",
+  "pass": true,
+  "detail": ""
+ },
+ {
+  "test": "[ipad-mini] full exam starts (30 items)",
+  "pass": true,
+  "detail": ""
+ },
+ {
+  "test": "[ipad-mini] mep exam starts (15 items)",
+  "pass": true,
+  "detail": ""
+ },
+ {
+  "test": "[ipad-mini] review exam starts (10 items)",
+  "pass": true,
+  "detail": ""
+ },
+ {
+  "test": "[ipad-mini] exam history listed",
+  "pass": true,
+  "detail": ""
+ },
+ {
+  "test": "[ipad-mini] review of wrong answers starts",
+  "pass": true,
+  "detail": ""
+ },
+ {
+  "test": "[ipad-mini] rewards page",
+  "pass": true,
+  "detail": ""
+ },
+ {
+  "test": "[ipad-mini] wrong PIN rejected",
+  "pass": true,
+  "detail": ""
+ },
+ {
+  "test": "[ipad-mini] all Parent Mode tabs render, all buttons wired",
+  "pass": true,
+  "detail": ""
+ },
+ {
+  "test": "[ipad-mini] parent report separates facts vs assumptions",
+  "pass": true,
+  "detail": ""
+ },
+ {
+  "test": "[ipad-mini] no diagnosis claims (ADHD)",
+  "pass": true,
+  "detail": ""
+ },
+ {
+  "test": "[ipad-mini] monthly report",
+  "pass": true,
+  "detail": ""
+ },
+ {
+  "test": "[ipad-mini] child cannot open parent mode without PIN",
+  "pass": true,
+  "detail": ""
+ },
+ {
+  "test": "[ipad-mini] no JS errors",
+  "pass": true,
+  "detail": "[]"
+ },
+ {
+  "test": "[ipad-mini] no horizontal overflow on home",
+  "pass": true,
+  "detail": ""
+ },
+ {
+  "test": "[phone] app opens (welcome screen)",
+  "pass": true,
+  "detail": ""
+ },
+ {
+  "test": "[phone] no horizontal overflow on welcome",
+  "pass": true,
+  "detail": ""
+ },
+ {
+  "test": "[phone] onboarding → Student Mode home",
+  "pass": true,
+  "detail": ""
+ },
+ {
+  "test": "[phone] every home button has a handler",
+  "pass": true,
+  "detail": "[]"
+ },
+ {
+  "test": "[phone] initial assessment completes (66 items, adaptive)",
+  "pass": true,
+  "detail": "66"
+ },
+ {
+  "test": "[phone] assessment flag saved",
+  "pass": true,
+  "detail": ""
+ },
+ {
+  "test": "[phone] daily plan shows blocks",
+  "pass": true,
+  "detail": "5"
+ },
+ {
+  "test": "[phone] 1st wrong → no \"Wrong\" only; hint + retry offered",
+  "pass": true,
+  "detail": ""
+ },
+ {
+  "test": "[phone] 2nd wrong → step-by-step explanation + correct answer",
+  "pass": true,
+  "detail": ""
+ },
+ {
+  "test": "[phone] similar-question button offered",
+  "pass": true,
+  "detail": ""
+ },
+ {
+  "test": "[phone] similar question uses same skill",
+  "pass": true,
+  "detail": "{'s': True, 'k': 'en.alpha'}"
+ },
+ {
+  "test": "[phone] failing similar → different explanation (not repeated)",
+  "pass": true,
+  "detail": ""
+ },
+ {
+  "test": "[phone] Thai voice requested",
+  "pass": true,
+  "detail": "['th-TH|ตัว น คือข้อใดคะ', 'th-TH|เก่งมาก!', 'th-TH|ปฏัก ขึ้นต้นด้วยพยัญชนะตัวใดคะ']"
+ },
+ {
+  "test": "[phone] English voice requested",
+  "pass": true,
+  "detail": "['th-TH|ไม่เป็นไรนะคะ ครูจะลองอธิบายอีกแบบหนึ่ง ', 'en-US|What is this?', 'en-US|What is this?']"
+ },
+ {
+  "test": "[phone] every lesson in all 7 subjects opens",
+  "pass": true,
+  "detail": "[]"
+ },
+ {
+  "test": "[phone] exercises work in every subject",
+  "pass": true,
+  "detail": ""
+ },
+ {
+  "test": "[phone] exam countdown runs",
+  "pass": true,
+  "detail": "('10:00', '9:58')"
+ },
+ {
+  "test": "[phone] exam resumes after reload (no data loss)",
+  "pass": true,
+  "detail": ""
+ },
+ {
+  "test": "[phone] time up → exam auto-submitted",
+  "pass": true,
+  "detail": ""
+ },
+ {
+  "test": "[phone] score & per-question time saved",
+  "pass": true,
+  "detail": "{'s': 2, 't': 10, 'auto': True, 'ms': [2016, 448]}"
+ },
+ {
+  "test": "[phone] exam explanation modal",
+  "pass": true,
+  "detail": ""
+ },
+ {
+  "test": "[phone] timed practice: question auto-advances at 0s",
+  "pass": true,
+  "detail": ""
+ },
+ {
+  "test": "[phone] full exam starts (30 items)",
+  "pass": true,
+  "detail": ""
+ },
+ {
+  "test": "[phone] mep exam starts (15 items)",
+  "pass": true,
+  "detail": ""
+ },
+ {
+  "test": "[phone] review exam starts (10 items)",
+  "pass": true,
+  "detail": ""
+ },
+ {
+  "test": "[phone] exam history listed",
+  "pass": true,
+  "detail": ""
+ },
+ {
+  "test": "[phone] review of wrong answers starts",
+  "pass": true,
+  "detail": ""
+ },
+ {
+  "test": "[phone] rewards page",
+  "pass": true,
+  "detail": ""
+ },
+ {
+  "test": "[phone] wrong PIN rejected",
+  "pass": true,
+  "detail": ""
+ },
+ {
+  "test": "[phone] all Parent Mode tabs render, all buttons wired",
+  "pass": true,
+  "detail": ""
+ },
+ {
+  "test": "[phone] parent report separates facts vs assumptions",
+  "pass": true,
+  "detail": ""
+ },
+ {
+  "test": "[phone] no diagnosis claims (ADHD)",
+  "pass": true,
+  "detail": ""
+ },
+ {
+  "test": "[phone] monthly report",
+  "pass": true,
+  "detail": ""
+ },
+ {
+  "test": "[phone] child cannot open parent mode without PIN",
+  "pass": true,
+  "detail": ""
+ },
+ {
+  "test": "[phone] no JS errors",
+  "pass": true,
+  "detail": "[]"
+ },
+ {
+  "test": "[phone] no horizontal overflow on home",
+  "pass": true,
+  "detail": ""
+ },
+ {
+  "test": "[desktop] app opens (welcome screen)",
+  "pass": true,
+  "detail": ""
+ },
+ {
+  "test": "[desktop] no horizontal overflow on welcome",
+  "pass": true,
+  "detail": ""
+ },
+ {
+  "test": "[desktop] onboarding → Student Mode home",
+  "pass": true,
+  "detail": ""
+ },
+ {
+  "test": "[desktop] every home button has a handler",
+  "pass": true,
+  "detail": "[]"
+ },
+ {
+  "test": "[desktop] initial assessment completes (66 items, adaptive)",
+  "pass": true,
+  "detail": "66"
+ },
+ {
+  "test": "[desktop] assessment flag saved",
+  "pass": true,
+  "detail": ""
+ },
+ {
+  "test": "[desktop] daily plan shows blocks",
+  "pass": true,
+  "detail": "5"
+ },
+ {
+  "test": "[desktop] 1st wrong → no \"Wrong\" only; hint + retry offered",
+  "pass": true,
+  "detail": ""
+ },
+ {
+  "test": "[desktop] 2nd wrong → step-by-step explanation + correct answer",
+  "pass": true,
+  "detail": ""
+ },
+ {
+  "test": "[desktop] similar-question button offered",
+  "pass": true,
+  "detail": ""
+ },
+ {
+  "test": "[desktop] similar question uses same skill",
+  "pass": true,
+  "detail": "{'s': True, 'k': 'en.alpha'}"
+ },
+ {
+  "test": "[desktop] failing similar → different explanation (not repeated)",
+  "pass": true,
+  "detail": ""
+ },
+ {
+  "test": "[desktop] Thai voice requested",
+  "pass": true,
+  "detail": "['th-TH|ตัว ค คือข้อใดคะ', 'th-TH|เยี่ยมเลย', 'th-TH|ตัว ณ คือข้อใดคะ']"
+ },
+ {
+  "test": "[desktop] English voice requested",
+  "pass": true,
+  "detail": "['th-TH|ไม่เป็นไรนะคะ ครูจะลองอธิบายอีกแบบหนึ่ง ', 'en-US|What is this?', 'en-US|What is this?']"
+ },
+ {
+  "test": "[desktop] every lesson in all 7 subjects opens",
+  "pass": true,
+  "detail": "[]"
+ },
+ {
+  "test": "[desktop] exercises work in every subject",
+  "pass": true,
+  "detail": ""
+ },
+ {
+  "test": "[desktop] exam countdown runs",
+  "pass": true,
+  "detail": "('10:00', '9:58')"
+ },
+ {
+  "test": "[desktop] exam resumes after reload (no data loss)",
+  "pass": true,
+  "detail": ""
+ },
+ {
+  "test": "[desktop] time up → exam auto-submitted",
+  "pass": true,
+  "detail": ""
+ },
+ {
+  "test": "[desktop] score & per-question time saved",
+  "pass": true,
+  "detail": "{'s': 2, 't': 10, 'auto': True, 'ms': [2014, 766]}"
+ },
+ {
+  "test": "[desktop] exam explanation modal",
+  "pass": true,
+  "detail": ""
+ },
+ {
+  "test": "[desktop] timed practice: question auto-advances at 0s",
+  "pass": true,
+  "detail": ""
+ },
+ {
+  "test": "[desktop] full exam starts (30 items)",
+  "pass": true,
+  "detail": ""
+ },
+ {
+  "test": "[desktop] mep exam starts (15 items)",
+  "pass": true,
+  "detail": ""
+ },
+ {
+  "test": "[desktop] review exam starts (10 items)",
+  "pass": true,
+  "detail": ""
+ },
+ {
+  "test": "[desktop] exam history listed",
+  "pass": true,
+  "detail": ""
+ },
+ {
+  "test": "[desktop] review of wrong answers starts",
+  "pass": true,
+  "detail": ""
+ },
+ {
+  "test": "[desktop] rewards page",
+  "pass": true,
+  "detail": ""
+ },
+ {
+  "test": "[desktop] wrong PIN rejected",
+  "pass": true,
+  "detail": ""
+ },
+ {
+  "test": "[desktop] all Parent Mode tabs render, all buttons wired",
+  "pass": true,
+  "detail": ""
+ },
+ {
+  "test": "[desktop] parent report separates facts vs assumptions",
+  "pass": true,
+  "detail": ""
+ },
+ {
+  "test": "[desktop] no diagnosis claims (ADHD)",
+  "pass": true,
+  "detail": ""
+ },
+ {
+  "test": "[desktop] monthly report",
+  "pass": true,
+  "detail": ""
+ },
+ {
+  "test": "[desktop] child cannot open parent mode without PIN",
+  "pass": true,
+  "detail": ""
+ },
+ {
+  "test": "[desktop] no JS errors",
+  "pass": true,
+  "detail": "[]"
+ },
+ {
+  "test": "[desktop] no horizontal overflow on home",
+  "pass": true,
+  "detail": ""
+ },
+ {
+  "test": "[offline] app loads with no internet (service worker)",
+  "pass": true,
+  "detail": ""
+ },
+ {
+  "test": "[offline] status shows ออฟไลน์",
+  "pass": true,
+  "detail": ""
+ },
+ {
+  "test": "[offline] exam + timer + auto-submit work offline",
+  "pass": true,
+  "detail": ""
+ },
+ {
+  "test": "[offline] answers persist across reload while offline",
+  "pass": true,
+  "detail": "(4, 4)"
+ },
+ {
+  "test": "[offline] back online detected",
+  "pass": true,
+  "detail": ""
+ }
+]

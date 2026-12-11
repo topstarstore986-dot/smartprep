@@ -1,0 +1,16 @@
+{
+  "name": "SMART PREP P.1 + MEP",
+  "short_name": "SMART PREP",
+  "description": "เตรียมสอบเข้า ป.1 และ MEP พร้อมครู AI",
+  "lang": "th",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#f4f7ff",
+  "theme_color": "#2350d8",
+  "icons": [
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable" }
+  ]
+}
